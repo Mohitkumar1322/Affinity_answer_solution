@@ -1,0 +1,160 @@
+1	https://www.olx.in/	
+2	https://www.olx.in/wishlist	
+3	https://www.olx.in/post	SELL
+4	https://www.olx.in/cars_c84	Cars
+5	https://www.olx.in/motorcycles_c81	Motorcycles
+6	https://www.olx.in/mobile-phones_c1453	Mobile Phones
+7	https://www.olx.in/for-sale-houses-apartments_c1725	For Sale: Houses & Apartments
+8	https://www.olx.in/scooters_c1413	Scooters
+9	https://www.olx.in/commercial-other-vehicles_c85	Commercial & Other Vehicles
+10	https://www.olx.in/for-rent-houses-apartments_c1723	For Rent: Houses & Apartments
+11	https://www.olx.in/cars_c84	
+12	https://www.olx.in/bikes_c2198	
+13	https://www.olx.in/motorcycles_c81	
+14	https://www.olx.in/scooters_c1413	
+15	https://www.olx.in/spare-parts_c1587	
+16	https://www.olx.in/bicycles_c1415	
+17	https://www.olx.in/properties_c3	
+18	https://www.olx.in/for-sale-houses-apartments_c1725	
+19	https://www.olx.in/for-rent-houses-apartments_c1723	
+20	https://www.olx.in/lands-plots_c1729	
+21	https://www.olx.in/for-rent-shops-offices_c1731	
+22	https://www.olx.in/for-sale-shops-offices_c1733	
+23	https://www.olx.in/pg-guest-houses_c1449	
+24	https://www.olx.in/electronics-appliances_c99	
+25	https://www.olx.in/tvs-video-audio_c1523	
+26	https://www.olx.in/kitchen-other-appliances_c1417	
+27	https://www.olx.in/computers-laptops_c1505	
+28	https://www.olx.in/cameras-lenses_c1517	
+29	https://www.olx.in/games-entertainment_c93	
+30	https://www.olx.in/fridges_c1617	
+31	https://www.olx.in/computer-accessories_c1515	
+32	https://www.olx.in/hard-disks-printers-monitors_c1509	
+33	https://www.olx.in/acs_c1619	
+34	https://www.olx.in/washing-machines_c1615	
+35	https://www.olx.in/mobiles_c1411	
+36	https://www.olx.in/mobile-phones_c1453	
+37	https://www.olx.in/accessories_c1457	
+38	https://www.olx.in/tablets_c1455	
+39	https://www.olx.in/commercial-vehicles-spares_c2207	
+40	https://www.olx.in/commercial-other-vehicles_c85	
+41	https://www.olx.in/spare-parts_c1585	
+42	https://www.olx.in/jobs_c4	
+43	https://www.olx.in/data-entry-back-office_c1737	
+44	https://www.olx.in/sales-marketing_c62	
+45	https://www.olx.in/bpo-telecaller_c164	
+46	https://www.olx.in/driver_c2206	
+47	https://www.olx.in/office-assistant_c2201	
+48	https://www.olx.in/delivery-collection_c2205	
+49	https://www.olx.in/teacher_c53	
+50	https://www.olx.in/cook_c2202	
+51	https://www.olx.in/receptionist-front-office_c2204	
+52	https://www.olx.in/operator-technician_c731	
+53	https://www.olx.in/it-engineer-developer_c56	
+54	https://www.olx.in/hotel-travel-executive_c1439	
+55	https://www.olx.in/accountant_c1441	
+56	https://www.olx.in/warehouse-staff_c401	
+57	https://www.olx.in/designer_c2203	
+58	https://www.olx.in/other-jobs_c65	
+59	https://www.olx.in/furniture_c628	
+60	https://www.olx.in/sofa-dining_c1593	
+61	https://www.olx.in/beds-wardrobes_c1591	
+62	https://www.olx.in/home-decor-garden_c575	
+63	https://www.olx.in/kids-furniture_c231	
+64	https://www.olx.in/other-household-items_c293	
+65	https://www.olx.in/fashion_c87	
+66	https://www.olx.in/men_c1793	
+67	https://www.olx.in/women_c1795	
+68	https://www.olx.in/kids_c235	
+69	https://www.olx.in/pets_c103	
+70	https://www.olx.in/fishes-aquarium_c1293	
+71	https://www.olx.in/pet-food-accessories_c175	
+72	https://www.olx.in/dogs_c139	
+73	https://www.olx.in/other-pets_c140	
+74	https://www.olx.in/books-sports-hobbies_c767	
+75	https://www.olx.in/books_c453	
+76	https://www.olx.in/gym-fitness_c771	
+77	https://www.olx.in/musical-instruments_c714	
+78	https://www.olx.in/sports-equipment_c100	
+79	https://www.olx.in/other-hobbies_c755	
+80	https://www.olx.in/services_c619	
+81	https://www.olx.in/education-classes_c1429	
+82	https://www.olx.in/tours-travel_c356	
+83	https://www.olx.in/electronics-repair-services_c523	
+84	https://www.olx.in/health-beauty_c741	
+85	https://www.olx.in/home-renovation-repair_c1301	
+86	https://www.olx.in/cleaning-pest-control_c1302	
+87	https://www.olx.in/legal-documentation-services_c1303	
+88	https://www.olx.in/packers-movers_c1304	
+89	https://www.olx.in/other-services_c625	
+90	https://www.olx.in/	Home
+91	https://www.olx.in/items/q-car-cover	All Categories
+92	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-896-sq-ft-in-tollygunge-kolkata-iid-1811282616	FEATURED ₹ 36,00,000 2 BHK - 2 Bathroom - 896 sqft 2BHK 896Sq. ft. flat with covered car parking, for sale in Eden Lake TOLLYGUNGE, KOLKATA NOV 17
+93	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-989-sq-ft-in-pisoli-pune-iid-1823204879	FEATURED ₹ 55,00,000 2 BHK - 2 Bathroom - 989 sqft Fully furnished 2 BHK, Cover car parking,East facing PISOLI, PUNE 5 DAYS AGO
+94	https://www.olx.in/item/spare-parts-c1585-other-spare-parts-in-medavakkam-chennai-iid-1825423523	FEATURED ₹ 2,500 Car Cover for Renault Kwid – Perfect Fit Neodrift Excel Condition MEDAVAKKAM, CHENNAI NOV 06
+95	https://www.olx.in/item/spare-parts-c1585-wheels-tyres-in-ganga-nagar-unit-6-bhubaneshwar-iid-1828424681	₹ 899 Celerio and other maruti cars wheel cover GANGA NAGAR UNIT 6, BHUBANESHWAR TODAY
+96	https://www.olx.in/item/spare-parts-c1585-audio-other-accessories-in-nanganallur-chennai-iid-1828424141	₹ 350 Unused Car cover NANGANALLUR, CHENNAI TODAY
+97	https://www.olx.in/item/spare-parts-c1585-other-spare-parts-in-fci-colony-2-kurnool-iid-1827199816	₹ 700 Hyundai Car cover FCI COLONY 2, KURNOOL TODAY
+98	https://www.olx.in/item/for-rent-houses-apartments-c1723-3-bhk-houses-villas-1200-sq-ft-in-thirumala-thiruvananthapuram-iid-1817328938	₹ 13,000 3 BHK - 3 Bathroom - 1200 sqft 3BHK First Floor for Rent in Thirumala with Covered Car Parking THIRUMALA, THIRUVANANTHAPURAM TODAY
+99	https://www.olx.in/item/spare-parts-c1585-other-spare-parts-in-kogilu-bengaluru-iid-1828418708	FEATURED ₹ 1,500 Brand new creta car cover KOGILU, BENGALURU TODAY
+100	https://www.olx.in/item/cars-c84-used-hyundai-elite-i20-in-station-road-jabalpur-iid-1828416559	₹ 5,10,000 2019 - 30,501 km Car condition acchi hai battery tyre seat cover sab good condition STATION ROAD, JABALPUR TODAY
+101	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-1090-sq-ft-in-gaur-chowk-greater-noida-iid-1828414699	₹ 42,56,000 2 BHK - 2 Bathroom - 1090 sqft 2BHK 1090 sq.ft available for sale with covered car parking. GAUR CHOWK, GREATER NOIDA TODAY
+102	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-817-sq-ft-in-joka-kolkata-iid-1823330017	₹ 43,00,000 2 BHK - 2 Bathroom - 817 sqft 2BHK flat with covered car parking sale in Orchard at Godrej Se7en JOKA, KOLKATA TODAY
+103	https://www.olx.in/item/for-rent-houses-apartments-c1723-2-bhk-apartments-870-sq-ft-in-medavakkam-chennai-iid-1828382906	₹ 19,000 2 BHK - 2 Bathroom - 870 sqft Rental apartment with covered car parking MEDAVAKKAM, CHENNAI TODAY
+104	https://www.olx.in/item/spare-parts-c1585-audio-other-accessories-in-borewell-road-bengaluru-iid-1828378949	₹ 1,500 Car Seat Cover Nexon (40:60) Split BOREWELL ROAD, BENGALURU TODAY
+105	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-925-sq-ft-in-medavakkam-chennai-iid-1828372976	₹ 71,12,500 2 BHK - 2 Bathroom - 925 sqft BEST DEAL - 2BHK FLATS WITH LIFT AND COVERED CAR PARKING MEDAVAKKAM MEDAVAKKAM, CHENNAI TODAY
+106	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-650-sq-ft-in-rajpur-khurd-extension-delhi-iid-1825971417	₹ 33,55,555 2 BHK - 2 Bathroom - 650 sqft 2BHK 2BATH .. PRIVATE ROOF RIGHTS .. Covered CAR PARKING RAJPUR KHURD EXTENSION, DELHI TODAY
+107	https://www.olx.in/item/for-rent-houses-apartments-c1723-3-bhk-apartments-1600-sq-ft-in-belatur-bengaluru-iid-1828370968	₹ 40,000 3 BHK - 3 Bathroom - 1600 sqft 3BHK for rent with covered car and bike parking and amenities BELATUR, BENGALURU TODAY
+108	https://www.olx.in/item/spare-parts-c1585-audio-other-accessories-in-sanarpura-sindri-iid-1828367605	₹ 1,250 Brand new Scorpio /Eartiga/ bolero neo / bolero / Tuv car cover SANARPURA, SINDRI TODAY
+109	https://www.olx.in/item/spare-parts-c1585-other-spare-parts-in-vesu-surat-iid-1828366590	₹ 1,000 Maruti Alto / Maruti Swift Car Cover – Excellent Condition VESU, SURAT TODAY
+110	https://www.olx.in/item/for-sale-houses-apartments-c1725-3-bhk-apartments-1350-sq-ft-in-dahisar-east-mumbai-iid-1763316022	₹ 1,90,00,000 3 BHK - 2 Bathroom - 1350 sqft 3bhk MICL With 1 Alloted covered car park DAHISAR EAST, MUMBAI TODAY
+111	https://www.olx.in/item/spare-parts-c1585-other-spare-parts-in-rohini-sector-2-delhi-iid-1828360104	₹ 1,000 Waterproof car covers ROHINI SECTOR 2, DELHI TODAY
+112	https://www.olx.in/item/for-sale-houses-apartments-c1725-1-bhk-apartments-609-sq-ft-in-handewadi-pune-iid-1820493752	FEATURED ₹ 28,51,000 1 BHK - 1 Bathroom - 609 sqft 1 BHK WITH COVERED CAR PARKING FOR URGENT SALE HANDEWADI, PUNE NOV 19
+113	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-houses-villas-900-sq-ft-in-jawahar-colony-faridabad-iid-1789276286	FEATURED ₹ 40,00,000 2 BHK - 1 Bathroom - 900 sqft 100 Gaj home with covered car parking near by main market JAWAHAR COLONY, FARIDABAD YESTERDAY
+114	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-831-sq-ft-in-eco-park-newtown-kolkata-iid-1828358506	₹ 68,00,000 2 BHK - 2 Bathroom - 831 sqft 2BHK Fully Furnished with Cover Car Parking -Sunrise Symphony, Newtown ECO PARK NEWTOWN, KOLKATA TODAY
+115	https://www.olx.in/item/for-sale-houses-apartments-c1725-3-bhk-apartments-1800-sq-ft-in-mira-road-mumbai-iid-1808973820	₹ 1,99,00,000 3 BHK - 3 Bathroom - 1800 sqft 3BHK SUPER SPACIOUS VERY BIG FLAT FOR SALE WITH 2 COVERED CAR PARKING MIRA ROAD, MUMBAI TODAY
+116	https://www.olx.in/item/spare-parts-c1585-all-cars-side-mirror-batman-cover-abs-plastic-piano-black-in-gangtok-private-estate-gangtok-iid-1804943156	₹ 2,499 All cars side mirror batman cover abs plastic piano black GANGTOK PRIVATE ESTATE, GANGTOK YESTERDAY
+117	https://www.olx.in/item/spare-parts-c1585-all-cars-side-mirror-cover-batman-style-abs-plastic-piano-black-in-anna-nagar-madurai-iid-1802991925	₹ 2,500 All cars side mirror cover batman style abs plastic piano black ANNA NAGAR, MADURAI YESTERDAY
+118	https://www.olx.in/item/for-rent-houses-apartments-c1723-2-bhk-apartments-1600-sq-ft-in-buxi-bazaar-cuttack-iid-1826225432	₹ 12,000 2 BHK - 2 Bathroom - 1600 sqft 2 BHK Flat in Ground Floor+covered parking for small car BUXI BAZAAR, CUTTACK YESTERDAY
+119	https://www.olx.in/item/for-rent-houses-apartments-c1723-2-bhk-apartments-647-sq-ft-in-avadi-chennai-iid-1828331521	₹ 15,354 2 BHK - 1 Bathroom - 647 sqft Semi-furnished 2BHK with Covered Car Parking for rent AVADI, CHENNAI YESTERDAY
+120	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-900-sq-ft-in-shalimar-garden-ghaziabad-iid-1828323026	₹ 54,99,999 2 BHK - 2 Bathroom - 900 sqft Specious 2 BHK with Lift Along with Covered Car Parking SHALIMAR GARDEN, GHAZIABAD YESTERDAY
+121	https://www.olx.in/item/for-sale-houses-apartments-c1725-3-bhk-builder-floors-1350-sq-ft-in-govindpuram-ghaziabad-iid-1787565848	₹ 47,99,999 YESTERDAY 3 BHK - 2 Bathroom - 1350 sqft 3 BHK luxury independent floor with lift covered car parking GOVINDPURAM, GHAZIABAD
+122	https://www.olx.in/item/for-sale-houses-apartments-c1725-1-bhk-apartments-600-sq-ft-in-kothrud-pune-iid-1828306858	₹ 80,00,000 1 BHK - 1 Bathroom - 600 sqft For Sale 1bhk with attached Terrace and Covered Car Park at Kothrud KOTHRUD, PUNE YESTERDAY
+123	https://www.olx.in/item/for-sale-houses-apartments-c1725-3-bhk-apartments-1350-sq-ft-in-airport-road-mohali-iid-1827935065	₹ 70,90,000 3 BHK - 2 Bathroom - 1350 sqft Smart Buyers Choose Smart 3Bhk Apartment with lift cover car parking AIRPORT ROAD, MOHALI YESTERDAY
+124	https://www.olx.in/item/spare-parts-c1585-other-spare-parts-in-rt-nagar-bengaluru-iid-1828301843	₹ 500 Omni car cover RT NAGAR, BENGALURU YESTERDAY
+125	https://www.olx.in/item/for-rent-houses-apartments-c1723-2-bhk-builder-floors-820-sq-ft-in-choolaimedu-chennai-iid-1826528646	₹ 25,000 2 BHK - 2 Bathroom - 820 sqft New Construction 2 BHK covered car parking in choolaimedu chennai CHOOLAIMEDU, CHENNAI YESTERDAY
+126	https://www.olx.in/item/spare-parts-c1585-car-body-cover-waterproof-mirror-pocket-for-creta-brv-seltos-s-cross-in-friends-colony-nagpur-iid-1828295708	₹ 1,450 Car Body Cover Waterproof Mirror Pocket for Creta BRV Seltos S-cross FRIENDS COLONY, NAGPUR YESTERDAY
+127	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-1240-sq-ft-in-sas-nagar-punjab-iid-1827554140	₹ 79,99,999 YESTERDAY 2 BHK - 2 Bathroom - 1240 sqft Fully furnished 2 bhk flat with store, covered car parking S.A.S. NAGAR, PUNJAB
+128	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-flats-apartments-950-sq-ft-in-dakhineshwar-kolkata-iid-1785849319	₹ 39,00,000 2 BHK - 2 Bathroom - 950 sqft Spacious 2 BHK Flat with Covered Car Parking For Sale in Dakshineswar DAKHINESHWAR, KOLKATA YESTERDAY
+129	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-houses-villas-713-sq-ft-in-jawahar-colony-faridabad-iid-1787652614	₹ 35,00,000 2 BHK - 1 Bathroom - 713 sqft 75 gaj home with covered car parking near sohna road highway JAWAHAR COLONY, FARIDABAD YESTERDAY
+130	https://www.olx.in/item/for-sale-houses-apartments-c1725-3-bhk-apartments-1078-sq-ft-in-medavakkam-chennai-iid-1828280900	₹ 75,46,000 3 BHK - 2 Bathroom - 1078 sqft DON'T MISS THIS - MEDAVAKKAM 3BHK FLAT WITH LIFT & COVERED CAR PARKING MEDAVAKKAM, CHENNAI YESTERDAY
+131	https://www.olx.in/item/for-sale-houses-apartments-c1725-2-bhk-apartments-912-sq-ft-in-kovilambakkam-kovilambakkam-chennai-iid-1828279050	₹ 72,10,400 2 BHK - 2 Bathroom - 912 sqft GOOD LAYOUT HOME - 2BHK WITH LIFT & COVERED CAR PARKING KOVILAMBAKKAM KOVILAMBAKKAM KOVILAMBAKKAM, CHENNAI YESTERDAY
+132	https://www.olx.in/kolkata_g4157275	Kolkata
+133	https://www.olx.in/mumbai_g4058997	Mumbai
+134	https://www.olx.in/chennai_g4059162	Chennai
+135	https://www.olx.in/pune_g4059014	Pune
+136	https://www.olx.in/bhubaneshwar_g4059049	Bhubaneshwar
+137	https://www.olx.in/hyderabad_g4058526	Hyderabad
+138	https://www.olx.in/chandigarh_g4058651	Chandigarh
+139	https://www.olx.in/nashik_g4059002	Nashik
+140	https://tech.olx.in/	Tech@OLX
+141	https://careers.olx.in/	Careers
+142	https://www.olx.in/blog	Blog
+143	https://help.olx.in/hc/en-us	Help
+144	https://www.olx.in/sitemap/most-popular	Sitemap
+145	https://help.olx.in/hc/en-us/categories/10781706981149-Legal-Privacy-information	Legal & Privacy information
+146	https://bugbase.ai/programs/olx	Vulnerability Disclosure Program
+147	https://www.facebook.com/share/15nUyTpVrb/?mibextid=wwXIfr	
+148	https://www.instagram.com/olx_india?igsh=MWdpNmdiMmJ2aDFncg==	
+149	https://www.youtube.com/@olx_india	
+150	https://x.com/OLX_India?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor	
+151	https://whatsapp.com/channel/0029VaCIzHV4tRrmJPFz6H15	
+152	https://www.linkedin.com/company/olxindia/posts/?feedView=all	
+153	https://play.google.com/store/apps/details?id=com.olx.southasia	
+154	https://itunes.apple.com/in/app/olx-buy-sell-near-you/id913492792?mt=8	
+155	https://www.carwale.com/	
+156	https://www.bikewale.com/	
+157	https://www.cartrade.com/	
+158	https://www.mobilityoutlook.com/	
+159	https://help.olx.in/hc/en-us	Help
+160	https://www.olx.in/sitemap/most-popular	Sitemap
