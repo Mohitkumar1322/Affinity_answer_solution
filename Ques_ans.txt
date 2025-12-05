@@ -1,0 +1,61 @@
+
+a) How many types of tigers can be found in the taxonomy table of the dataset? What is the "ncbi_id" of the Sumatran Tiger? (hint: use the biological name of the tiger) ?
+
+486
+SELECT COUNT(*) FROM taxonomy WHERE LOWER(species) LIKE '%tigris%' OR LOWER(tax_string) LIKE '%tigris%' OR LOWER(tax_string) LIKE '%tiger%';
+
+78
+SELECT ncbi_id, species, tax_string FROM taxonomy WHERE LOWER(species) LIKE '%sumatra%' OR LOWER(tax_string) LIKE '%sumatra%';
+
+
+b) Find all the columns that can be used to connect the tables in the given database?
+
+
+
+Join columns: rfam_acc, rfamseq_acc, ncbi_id, clan_acc
+Notes: family.rfam_acc ↔ full_region.rfam_acc; full_region.rfamseq_acc ↔ rfamseq.rfamseq_acc; rfamseq.ncbi_id ↔ taxonomy.ncbi_id; clan.clan_acc ↔ clan_membership.clan_acc (and clan_membership.rfam_acc ↔ family.rfam_acc).
+
+
+c) Which type of rice has the longest DNA sequence? (hint: use the rfamseq and the taxonomy tables)?
+
+SELECT rf.rfamseq_acc, rf.length AS seq_length, tx.ncbi_id, tx.species FROM rfamseq rf JOIN taxonomy tx ON rf.ncbi_id = tx.ncbi_id WHERE LOWER(tx.species) LIKE '%oryza%' OR LOWER(tx.tax_string) LIKE '%oryza%' ORDER BY rf.length DESC LIMIT 1;
+
++----------------+------------+---------+-----------------+
+| rfamseq_acc    | seq_length | ncbi_id | species         |
++----------------+------------+---------+-----------------+
+| SPHZ02000001.1 |   80745213 |  110450 | Oryza granulata |
++----------------+------------+---------+-----------------+
+1 row in set (16 min 44.053 sec)
+
+
+d) We want to paginate a list of the family names and their longest DNA sequence lengths (in descending order of length) where only families that have DNA sequence lengths greater than 1,000,000 are included. Give a query that will return the 9th page when there are 15 results per page. (hint: we need the family accession ID, family name and the maximum length in the results)
+
+mysql> SELECT f.rfam_acc AS family_accession, f.rfam_id AS family_name, MAX(rf.length) AS max_seq_length FROM family f JOIN full_region fr ON f.rfam_acc = fr.rfam_acc JOIN rfamseq rf ON fr.rfamseq_acc = rf.rfamseq_acc GROUP BY f.rfam_acc, f.rfam_id HAVING MAX(rf.length) > 1000000 ORDER BY max_seq_length DESC LIMIT 15 OFFSET 120;
+
+
+
+
+
+ou can run this script directly in a CoCalc terminal or as a .sh file.
+
+Create a new file in your CoCalc project, e.g., process_amfi.sh.
+
+Paste the script content into this new file.
+
+Open a Terminal (Files 
+→
+→ New 
+→
+→ Terminal).
+
+Make the script executable (optional, but good practice):
+
+chmod +x process_amfi.sh
+Run the script:
+
+./process_amfi.sh
+or with custom URL/output:
+
+./process_amfi.sh "https://www.example.com/other_nav.txt" "my_nav_data.tsv"
+The script will download the data, process it, and save the output to amfi_nav.tsv (or your specified output file) in your project directory.
+
